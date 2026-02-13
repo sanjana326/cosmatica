@@ -1,0 +1,22 @@
+# OS junk
+Thumbs.db
+.DS_Store
+
+# ProcessWire site runtime data (keep out of Git)
+site/assets/cache/
+site/assets/sessions/
+site/assets/logs/
+site/assets/backups/
+
+# Secrets/config
+site/config.php
+
+# Temporary compiler output
+site/assets/WireTempDir/
+
+# IDE/Editor
+.vscode/
+.idea/
+
+# Node
+node_modules/
